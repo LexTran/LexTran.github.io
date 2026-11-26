@@ -17,5 +17,17 @@
     "original_image": "https://content-management-files.canva.com/1592c78f-b517-463b-bc6c-2fbc8c1efc49/CRAFTModelLaunchCreativeBrief1.png",
     "image_source": "https://www.canva.com/newsroom/news/canva-craft/",
     "note": "Official Canva newsroom graphic showing the launch DesignArena ranking reported in the linked X post: fourth place, Elo 1340. Encoded as WebP at original 1920x1080 resolution."
+  },
+  "distillfactory.webp": {
+    "source": "Author-provided architecture diagram of the internal DistillFactory framework (DistillFactory.png).",
+    "note": "Encoded as lossless WebP at the original 1530x1342 resolution. Diagram labels are in Chinese."
+  },
+  "proteus-latency.webp": {
+    "source": "Author-provided screenshot of an internal progress update (speedup.png), redacted by the author.",
+    "note": "Supports the 31-33% latency reduction reported for Canva Proteus at the 50% rollout stage. Encoded as lossless WebP at the original 1350x232 resolution."
+  },
+  "proteus-savings.webp": {
+    "source": "Author-provided screenshot of an internal cost analysis (savings.png), annotated by the author.",
+    "note": "Supports the $540K-a-year savings estimate for Canva Proteus. Encoded as lossless WebP at the original 1342x244 resolution."
   }
 }

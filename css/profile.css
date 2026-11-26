@@ -430,6 +430,7 @@ a.paper-figure::after {
 .experience-showcase-copy { display: grid; gap: 8px; font-size: 14px; line-height: 1.6; color: var(--muted); }
 .experience-showcase-copy strong { color: var(--ink); font-size: 17px; }
 .experience-showcase-link { color: var(--link); }
+.experience-showcase-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .experience-showcase-source { font-size: 12px; color: var(--muted); }
 .experience-ranking { aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; }
 .experience-ranking img { padding: 0; max-height: none; border-radius: 8px; }

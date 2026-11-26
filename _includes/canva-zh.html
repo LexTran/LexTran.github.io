@@ -1,0 +1,69 @@
+<header class="work-hero work-hero--stats" id="overview">
+  <div>
+    <p class="work-eyebrow">CANVA · AI EFFICIENCY</p>
+    <h1>模型蒸馏与<br>推理加速</h1>
+    <p class="work-lead">在 Canva AI Efficiency 团队担任研究实习生期间，我主要负责模型侧的加速算法业务与研究：业务上负责 Canva Craft v1 的蒸馏加速与 Canva Proteus 的模型加速，并主导开发内部蒸馏框架 DistillFactory；研究上关注分布匹配步数蒸馏与面向生成的 token 压缩。</p>
+    <p class="work-meta">研究实习生 · 2026.04 – 至今</p>
+    <nav class="work-jump" aria-label="浏览实习工作">
+      <a href="#production"><span>01</span> 模型加速业务 <span aria-hidden="true">↓</span></a>
+      <a href="#research"><span>02</span> 研究方向 <span aria-hidden="true">↓</span></a>
+    </nav>
+  </div>
+  <div class="work-stats" role="group" aria-label="关键数据">
+    <div class="work-stat"><p class="work-stat-value">40&nbsp;→&nbsp;8</p><p class="work-stat-label">NFE · Craft&nbsp;v1 步数蒸馏</p></div>
+    <div class="work-stat"><p class="work-stat-value">#4</p><p class="work-stat-label">Craft 发布时 DesignArena 图像榜排名</p></div>
+    <div class="work-stat"><p class="work-stat-value">31–33%</p><p class="work-stat-label">Proteus 平均单次调用延迟降低</p></div>
+    <div class="work-stat"><p class="work-stat-value">$540K</p><p class="work-stat-label">内部估算的平均年度成本节省</p></div>
+  </div>
+</header>
+<section class="work-section" id="production" aria-labelledby="production-heading">
+  <div class="work-section-heading"><span class="work-number">01</span><div><p class="work-eyebrow">业务落地</p><h2 id="production-heading">模型加速业务</h2></div></div>
+  <p class="work-intro">业务侧的工作围绕线上模型的推理效率展开：为图像生成模型 Canva Craft 做步数蒸馏，为 Canva 中 Edit 功能所使用的 Proteus 模型做加速，并主导开发团队内部的蒸馏框架 DistillFactory。</p>
+  <nav class="efficiency-nav" aria-label="模型加速业务"><a href="#craft">Canva Craft v1</a><a href="#proteus">Canva Proteus</a><a href="#distillfactory">DistillFactory</a></nav>
+  <article class="efficiency-study" id="craft">
+    <h3>Canva Craft v1 · 步数蒸馏</h3>
+    <p class="work-description">负责 <a href="https://www.canva.com/newsroom/news/canva-craft/">Canva Craft</a> v1 的蒸馏加速，将单次生成所需的网络评估次数从 <strong>40 NFE 降至 8 NFE</strong>。该模型发布时位列 DesignArena 图像榜<strong>第 4 名</strong>。</p>
+    <div class="craft-grid">
+      <div class="metric-card">
+        <div class="nfe-row"><p class="nfe-label"><strong>40<small>NFE</small></strong><span>蒸馏前</span></p><div class="nfe-bar nfe-bar--before" style="--n: 40" aria-hidden="true"></div></div>
+        <div class="nfe-row"><p class="nfe-label"><strong>8<small>NFE</small></strong><span>蒸馏后</span></p><div class="nfe-bar nfe-bar--after" style="--n: 8" aria-hidden="true"></div></div>
+        <p class="metric-note">每一格代表一次网络评估（NFE，number of function evaluations）。</p>
+      </div>
+      <figure><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/craft-designarena.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/craft-designarena.webp' | relative_url }}" alt="Canva Craft 发布时位列 DesignArena 第 4 名，Elo 1340（2026 年 10 月）" width="1920" height="1080" loading="lazy"></a><figcaption>Canva Craft 发布时的 DesignArena 排名（Canva 官方发布图）。<a href="https://x.com/canva/status/2113348707223753165" target="_blank" rel="noopener noreferrer">X 上的原推文 ↗</a></figcaption></figure>
+    </div>
+  </article>
+  <article class="efficiency-study" id="proteus">
+    <h3>Canva Proteus · 编辑模型加速</h3>
+    <p class="work-description">Proteus 是 Canva 中 Edit 功能所使用的模型。我负责它的加速工作，通过模型蒸馏降低推理开销：平均单次调用延迟降低 <strong>31%–33%</strong>；按内部估算，平均每年节省约 <strong>$540K</strong>。</p>
+    <div class="metric-grid">
+      <div class="metric-card"><p class="result-speed">−31% ~ −33%</p><p class="result-time">平均单次调用延迟</p><p class="metric-note">线上 50% 放量阶段的观测结果。</p></div>
+      <div class="metric-card"><p class="result-speed">$540K / 年</p><p class="result-time">内部估算的平均成本节省</p><p class="metric-note">已计入额外重试带来的成本。</p></div>
+    </div>
+    <h4 class="evidence-heading">数据来源</h4>
+    <p class="work-description">以下截图来自内部进展同步，部分信息已打码。</p>
+    <div class="evidence-list">
+      <figure><p class="figure-scroll-hint">横向滑动可查看完整截图 →</p><div class="figure-scroll" role="region" tabindex="0" aria-label="延迟数据截图"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/proteus-latency.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/proteus-latency.webp' | relative_url }}" alt="内部进展同步截图：50% 放量显示延迟降低约 31–33%，并感谢 Lex Tan 等人的模型蒸馏工作" width="1350" height="232" loading="lazy"></a></div><figcaption>50% 放量阶段的进展同步：延迟降低约 31%–33%。</figcaption></figure>
+      <figure><p class="figure-scroll-hint">横向滑动可查看完整截图 →</p><div class="figure-scroll" role="region" tabindex="0" aria-label="成本数据截图"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/proteus-savings.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/proteus-savings.webp' | relative_url }}" alt="内部成本分析截图：即使计入额外重试的成本，每年仍节省 54 万美元" width="1342" height="244" loading="lazy"></a></div><figcaption>成本分析：即使计入额外重试的成本，每年仍节省 $540K。</figcaption></figure>
+    </div>
+    <p class="experiment-note">延迟与成本数据均来自内部线上实验与估算，并非公开基准。</p>
+  </article>
+  <article class="efficiency-study" id="distillfactory">
+    <h3>DistillFactory · 内部蒸馏框架</h3>
+    <p class="work-description">主导开发团队内部使用的蒸馏训练框架 DistillFactory。一份 YAML 配置描述一次蒸馏任务，Trainer 据此装配可插拔的组件并跑完整个生命周期：模型通过 ModelAdapter 接入，Algorithm 只负责计算 loss（已包含 progressive、DMD、DMD2、TDM、CDM 等算法），Engine 负责梯度累积、参数更新与 checkpoint 的保存恢复，最终导出 student 权重用于推理。</p>
+    <div class="work-focus"><p><strong>组件解耦</strong>算法只声明所需的 teacher、student、fake 角色并计算 loss，不依赖具体模型；运行时支持单卡、多卡复制与 FSDP2，并配有集群提交工具。</p><p><strong>接入新模型</strong>同结构的新权重只需修改配置；新架构则继承 Adapter 基类并实现四个方法，其余组件无需改动（图中橙色部分）。</p></div>
+    <figure class="framework-figure">
+      <p class="figure-scroll-hint">横向滑动可查看完整架构图 →</p>
+      <div class="figure-scroll" role="region" tabindex="0" aria-label="DistillFactory 架构图" style="--min: 860px"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}" alt="DistillFactory 架构图：YAML 配置、训练数据与预检作为输入；DistillationTrainer 装配 RoleManager、Runtime、Callbacks、ModelAdapter、Algorithm、Engine 与 Context Cache；产出 student 权重与 checkpoint 并用于推理；另含集群提交流程与接入新模型的五个步骤" width="1530" height="1342" loading="lazy"></a></div>
+      <figcaption>DistillFactory 架构总览：输入、可插拔的训练组件、集群提交、产物与推理，以及接入新模型的步骤。<a href="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}" target="_blank" rel="noopener">在新标签页查看原图 ↗</a></figcaption>
+    </figure>
+  </article>
+</section>
+<section class="work-section" id="research" aria-labelledby="research-heading">
+  <div class="work-section-heading"><span class="work-number">02</span><div><p class="work-eyebrow">研究探索</p><h2 id="research-heading">研究方向</h2></div></div>
+  <p class="work-intro">业务之外，我在 Canva 围绕生成模型的推理效率开展两个方向的研究。</p>
+  <div class="research-grid">
+    <article class="research-card"><p class="work-eyebrow">步数蒸馏</p><h3>新型分布匹配步数蒸馏算法</h3><p>研究新的分布匹配蒸馏算法：让少步 student 的输出分布对齐多步 teacher，从而用更少的采样步数完成生成。</p></article>
+    <article class="research-card"><p class="work-eyebrow">TOKEN 压缩</p><h3>面向生成的 token 压缩方法</h3><p>研究适用于生成任务的 token 压缩方法：减少模型需要处理的 token 数量，以降低每次网络评估的计算开销。</p></article>
+  </div>
+</section>
+<footer class="work-footer"><p>谭立行 · 实习工作选集</p><a href="{{ '/homepage_cn.html' | relative_url }}#experience">← 返回工作经历</a></footer>

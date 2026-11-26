@@ -1,0 +1,69 @@
+<header class="work-hero work-hero--stats" id="overview">
+  <div>
+    <p class="work-eyebrow">CANVA · AI EFFICIENCY</p>
+    <h1>Model distillation.<br>Faster inference.</h1>
+    <p class="work-lead">As a Research Intern on Canva’s AI Efficiency team, I work on model-side acceleration in both production and research: I am responsible for the distillation of Canva Craft v1 and the acceleration of Canva Proteus, lead the development of the internal distillation framework DistillFactory, and study distribution-matching step distillation and token compression for generation.</p>
+    <p class="work-meta">Research Intern · Apr 2026 – Present</p>
+    <nav class="work-jump" aria-label="Explore this work">
+      <a href="#production"><span>01</span> Model acceleration in production <span aria-hidden="true">↓</span></a>
+      <a href="#research"><span>02</span> Research directions <span aria-hidden="true">↓</span></a>
+    </nav>
+  </div>
+  <div class="work-stats" role="group" aria-label="Key numbers">
+    <div class="work-stat"><p class="work-stat-value">40&nbsp;→&nbsp;8</p><p class="work-stat-label">NFE · Craft&nbsp;v1 step distillation</p></div>
+    <div class="work-stat"><p class="work-stat-value">#4</p><p class="work-stat-label">DesignArena image leaderboard at Craft’s launch</p></div>
+    <div class="work-stat"><p class="work-stat-value">31–33%</p><p class="work-stat-label">Lower average per&#8209;call latency for Proteus</p></div>
+    <div class="work-stat"><p class="work-stat-value">$540K</p><p class="work-stat-label">Average annual savings, internal estimate</p></div>
+  </div>
+</header>
+<section class="work-section" id="production" aria-labelledby="production-heading">
+  <div class="work-section-heading"><span class="work-number">01</span><div><p class="work-eyebrow">PRODUCTION</p><h2 id="production-heading">Model acceleration in production</h2></div></div>
+  <p class="work-intro">My production work centers on the inference efficiency of models in the product: step distillation for the image generation model Canva Craft, acceleration of Proteus, the model behind the Edit feature in Canva, and leading the development of the team’s internal distillation framework, DistillFactory.</p>
+  <nav class="efficiency-nav" aria-label="Model acceleration work"><a href="#craft">Canva Craft v1</a><a href="#proteus">Canva Proteus</a><a href="#distillfactory">DistillFactory</a></nav>
+  <article class="efficiency-study" id="craft">
+    <h3>Canva Craft v1 · Step distillation</h3>
+    <p class="work-description">I am responsible for the distillation of <a href="https://www.canva.com/newsroom/news/canva-craft/">Canva Craft</a> v1, cutting the number of network evaluations per generation from <strong>40 NFE to 8 NFE</strong>. The model debuted at <strong>No. 4</strong> on DesignArena’s image leaderboard.</p>
+    <div class="craft-grid">
+      <div class="metric-card">
+        <div class="nfe-row"><p class="nfe-label"><strong>40<small>NFE</small></strong><span>Before distillation</span></p><div class="nfe-bar nfe-bar--before" style="--n: 40" aria-hidden="true"></div></div>
+        <div class="nfe-row"><p class="nfe-label"><strong>8<small>NFE</small></strong><span>After distillation</span></p><div class="nfe-bar nfe-bar--after" style="--n: 8" aria-hidden="true"></div></div>
+        <p class="metric-note">Each tick is one network evaluation (NFE, number of function evaluations).</p>
+      </div>
+      <figure><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/craft-designarena.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/craft-designarena.webp' | relative_url }}" alt="Canva Craft debuted at #4 on DesignArena with an Elo score of 1340 (October 2026)" width="1920" height="1080" loading="lazy"></a><figcaption>Canva Craft’s DesignArena ranking at launch (official Canva graphic). <a href="https://x.com/canva/status/2113348707223753165" target="_blank" rel="noopener noreferrer">Original post on X ↗</a></figcaption></figure>
+    </div>
+  </article>
+  <article class="efficiency-study" id="proteus">
+    <h3>Canva Proteus · Accelerating the editing model</h3>
+    <p class="work-description">Proteus is the model behind the Edit feature in Canva. I am responsible for its acceleration, using model distillation to reduce inference cost: average per-call latency dropped by <strong>31%–33%</strong>, and the internal estimate puts the average savings at about <strong>$540K a year</strong>.</p>
+    <div class="metric-grid">
+      <div class="metric-card"><p class="result-speed">−31% to −33%</p><p class="result-time">Average per-call latency</p><p class="metric-note">Observed in production at the 50% rollout stage.</p></div>
+      <div class="metric-card"><p class="result-speed">$540K / year</p><p class="result-time">Average savings, internal estimate</p><p class="metric-note">Already accounts for the cost of extra retries.</p></div>
+    </div>
+    <h4 class="evidence-heading">Where the numbers come from</h4>
+    <p class="work-description">The screenshots below are from internal progress updates, with some details redacted.</p>
+    <div class="evidence-list">
+      <figure><p class="figure-scroll-hint">Swipe horizontally to see the full screenshot →</p><div class="figure-scroll" role="region" tabindex="0" aria-label="Latency screenshot"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/proteus-latency.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/proteus-latency.webp' | relative_url }}" alt="Internal update: the 50% rollout shows about 31–33% lower latency, with kudos to Lex Tan and a colleague for the model distillation work" width="1350" height="232" loading="lazy"></a></div><figcaption>Progress update at the 50% rollout stage: about 31%–33% lower latency.</figcaption></figure>
+      <figure><p class="figure-scroll-hint">Swipe horizontally to see the full screenshot →</p><div class="figure-scroll" role="region" tabindex="0" aria-label="Cost screenshot"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/proteus-savings.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/proteus-savings.webp' | relative_url }}" alt="Internal cost analysis: even counting the cost of extra retries, the saving is still $540K a year" width="1342" height="244" loading="lazy"></a></div><figcaption>Cost analysis: still saving $540K a year after counting the cost of extra retries.</figcaption></figure>
+    </div>
+    <p class="experiment-note">Latency and cost figures come from internal production experiments and estimates, not a public benchmark.</p>
+  </article>
+  <article class="efficiency-study" id="distillfactory">
+    <h3>DistillFactory · Internal distillation framework</h3>
+    <p class="work-description">I lead the development of DistillFactory, the distillation training framework used inside the team. One YAML config describes a distillation run, and the Trainer assembles pluggable components from it and drives the full lifecycle: models plug in through a ModelAdapter, an Algorithm only computes the loss (progressive, DMD, DMD2, TDM, and CDM are included), and the Engine handles gradient accumulation, optimizer steps, and checkpoint save and resume, before the student weights are exported for inference.</p>
+    <div class="work-focus"><p><strong>Decoupled components</strong>An algorithm declares the teacher, student, and fake roles it needs and computes the loss, independent of any specific model. The runtime supports single-GPU, multi-GPU replication, and FSDP2, with tooling for cluster submission.</p><p><strong>Onboarding a new model</strong>New weights for an existing architecture only need a config change. A new architecture subclasses the base Adapter and implements four methods; nothing else changes (the orange parts of the diagram).</p></div>
+    <figure class="framework-figure">
+      <p class="figure-scroll-hint">Swipe horizontally to see the full diagram →</p>
+      <div class="figure-scroll" role="region" tabindex="0" aria-label="DistillFactory architecture diagram" style="--min: 860px"><a class="paper-figure work-image" href="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}"><img src="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}" alt="DistillFactory architecture: a YAML config, training data, and a dry-run check as inputs; a DistillationTrainer that assembles RoleManager, Runtime, Callbacks, ModelAdapter, Algorithm, Engine, and Context Cache; student weights and checkpoints as outputs, reused for inference; plus the cluster submission flow and the five steps for onboarding a new model" width="1530" height="1342" loading="lazy"></a></div>
+      <figcaption>DistillFactory at a glance: inputs, pluggable training components, cluster submission, outputs and inference, and the steps for onboarding a new model. Diagram labels are in Chinese. <a href="{{ '/assets/img/work/canva/distillfactory.webp' | relative_url }}" target="_blank" rel="noopener">Open full size ↗</a></figcaption>
+    </figure>
+  </article>
+</section>
+<section class="work-section" id="research" aria-labelledby="research-heading">
+  <div class="work-section-heading"><span class="work-number">02</span><div><p class="work-eyebrow">RESEARCH</p><h2 id="research-heading">Research directions</h2></div></div>
+  <p class="work-intro">Alongside the production work, I pursue two research directions at Canva on the inference efficiency of generative models.</p>
+  <div class="research-grid">
+    <article class="research-card"><p class="work-eyebrow">STEP DISTILLATION</p><h3>New distribution-matching step distillation algorithms</h3><p>New distribution-matching distillation algorithms that align a few-step student’s output distribution with a many-step teacher’s, so generation takes fewer sampling steps.</p></article>
+    <article class="research-card"><p class="work-eyebrow">TOKEN COMPRESSION</p><h3>Token compression for generation</h3><p>Token compression methods designed for generative tasks: reducing the number of tokens the model has to process to lower the cost of each network evaluation.</p></article>
+  </div>
+</section>
+<footer class="work-footer"><p>Lixing Tan · Selected internship work</p><a href="{{ '/' | relative_url }}#experience">← Back to experience</a></footer>
