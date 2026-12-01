@@ -13,6 +13,7 @@
   {
     "id": "craft-ranking",
     "type": "manual",
+    "hidden": true,
     "month": "2026-10",
     "date_basis": "event",
     "celebrate": true,
